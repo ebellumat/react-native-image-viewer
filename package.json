@@ -16,7 +16,7 @@
     "image-viewer"
   ],
   "author": "ascoders",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "react-native-image-pan-zoom": "^2.1.9"
   },
